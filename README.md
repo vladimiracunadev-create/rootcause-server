@@ -310,6 +310,7 @@ python3 scripts/docs_pdf.py
 | [rootcause-qr-inspector](https://github.com/vladimiracunadev-create/rootcause-qr-inspector) | Códigos QR |
 | [rootcause-bitcoin-defense](https://github.com/vladimiracunadev-create/rootcause-bitcoin-defense) | Custodia Bitcoin |
 | [rootcause-blockchain-security](https://github.com/vladimiracunadev-create/rootcause-blockchain-security) | Contratos y puentes |
+| [rootcause-linux-inspector](https://github.com/vladimiracunadev-create/rootcause-linux-inspector) | Estación Linux *(alfa)* |
 | **rootcause-server** | **El servidor y su red** |
 
 ---
